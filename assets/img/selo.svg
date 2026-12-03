@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<title>Sabor de Casa</title>
+
+<circle cx="150" cy="150" r="130" fill="#2A442B"/>
+<circle cx="150" cy="150" r="117.0" fill="none" stroke="#EDDFC4" stroke-width="2.6" stroke-dasharray="2.6 7.2" stroke-linecap="round"/>
+<g transform="translate(150 135.1) scale(1.238)"><path d="M0 -62 C-34 -92 -66 -62 -40 -34 L0 8 L40 -34 C66 -62 34 -92 0 -62 Z" fill="#A35219" transform="scale(.55) translate(0 -26)"/><path d="M-30 -2 q-10 -14 0 -26 M30 -2 q10 -14 0 -26" fill="none" stroke="#A35219" stroke-width="5" stroke-linecap="round"/><rect x="-56" y="6" width="112" height="12" rx="6" fill="#EDDFC4"/><circle cx="0" cy="3" r="6" fill="#EDDFC4"/><path d="M-52 20 H52 V54 Q52 74 32 74 H-32 Q-52 74 -52 54 Z" fill="#EDDFC4"/><rect x="-74" y="30" width="24" height="9" rx="4.5" fill="#EDDFC4"/><rect x="50" y="30" width="24" height="9" rx="4.5" fill="#EDDFC4"/><path d="M-34 44 H34" stroke="#2A442B" stroke-width="4" stroke-linecap="round"/></g>
+</svg>

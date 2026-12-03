@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Padrão azulejo - Sabor de Casa</title>
+  <defs>
+    <!-- Pétala base -->
+    <path id="petala" d="M0 0 C-9 -10 -9 -26 0 -36 C9 -26 9 -10 0 0 Z"/>
+
+    <!-- Azulejo A: fundo terracota, flor creme e anel verde -->
+    <g id="tA">
+      <rect width="100" height="100" fill="#A35219"/>
+      <circle cx="50" cy="50" r="40" fill="#2A442B"/>
+      <circle cx="50" cy="50" r="34" fill="#EDDFC4"/>
+      <g transform="translate(50 50)" fill="#A35219">
+        <use href="#petala" transform="rotate(0)"/>
+        <use href="#petala" transform="rotate(45)"/>
+        <use href="#petala" transform="rotate(90)"/>
+        <use href="#petala" transform="rotate(135)"/>
+        <use href="#petala" transform="rotate(180)"/>
+        <use href="#petala" transform="rotate(225)"/>
+        <use href="#petala" transform="rotate(270)"/>
+        <use href="#petala" transform="rotate(315)"/>
+      </g>
+      <circle cx="50" cy="50" r="9" fill="#2A442B"/>
+      <circle cx="50" cy="50" r="3.5" fill="#EDDFC4"/>
+      <g fill="#EDDFC4">
+        <circle cx="8" cy="8" r="5"/><circle cx="92" cy="8" r="5"/>
+        <circle cx="8" cy="92" r="5"/><circle cx="92" cy="92" r="5"/>
+      </g>
+    </g>
+
+    <!-- Azulejo B: fundo creme, gotas alternadas e estrela -->
+    <g id="tB">
+      <rect width="100" height="100" fill="#EDDFC4"/>
+      <g transform="translate(50 50)">
+        <g fill="#A35219">
+          <use href="#petala" transform="rotate(45) translate(0 -4)"/>
+          <use href="#petala" transform="rotate(225) translate(0 -4)"/>
+        </g>
+        <g fill="#2A442B">
+          <use href="#petala" transform="rotate(135) translate(0 -4)"/>
+          <use href="#petala" transform="rotate(315) translate(0 -4)"/>
+        </g>
+        <path d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4 Z" fill="#311F11"/>
+        <circle r="3" fill="#EDDFC4"/>
+      </g>
+      <g fill="none" stroke="#2A442B" stroke-width="2.5">
+        <circle cx="12" cy="12" r="7"/><circle cx="88" cy="12" r="7"/>
+        <circle cx="12" cy="88" r="7"/><circle cx="88" cy="88" r="7"/>
+      </g>
+      <g fill="#A35219">
+        <circle cx="12" cy="12" r="2.5"/><circle cx="88" cy="12" r="2.5"/>
+        <circle cx="12" cy="88" r="2.5"/><circle cx="88" cy="88" r="2.5"/>
+      </g>
+    </g>
+
+    <!-- Bloco repetível 2x2 (200x200) -->
+    <pattern id="azulejo" width="200" height="200" patternUnits="userSpaceOnUse">
+      <use href="#tA" x="0" y="0"/>
+      <use href="#tB" x="100" y="0"/>
+      <use href="#tB" x="0" y="100"/>
+      <use href="#tA" x="100" y="100"/>
+      <g fill="none" stroke="#311F11" stroke-opacity=".18" stroke-width="1">
+        <path d="M100 0V200M0 100H200"/>
+      </g>
+    </pattern>
+  </defs>
+
+  <rect width="200" height="200" fill="url(#azulejo)"/>
+</svg>
